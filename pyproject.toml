@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "yapf-rangef"
+version = "0.1.0"
+description = "Partial yapf formatting for code ranges"
+authors = ["bissli <bissli@xyz.com>"]
+readme = "README.rst"
+packages = [{ include = "rangef", from = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+yapf = "*"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+asserts = "^0.12.0"
+
+[tool.poetry.scripts]
+yapf-rangef = "rangef.core:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
